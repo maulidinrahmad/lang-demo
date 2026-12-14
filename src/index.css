@@ -1,1 +1,20 @@
 @import "tailwindcss";
+
+@keyframes tringlisZoomPop {
+  0% {
+    opacity: 0;
+    transform: scale(0.75);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.tringlis-zoom-in {
+  animation: tringlisZoomPop 0.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
