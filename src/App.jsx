@@ -4,7 +4,7 @@ import PaywallModal from "./components/PaywallModal";
 import LoginPage from "./pages/LoginPage";
 import { useAuth } from "./context/AuthContext";
 import { SUBSCRIPTION_TIERS } from "./services/accessService";
-import logo1 from "./assets/logo1.png";
+import logo1 from "./assets/logo.gif";
 import phase1Img from "./assets/phase1.png";
 import phase2Img from "./assets/phase2.png";
 import phase3Img from "./assets/phase3.png";
@@ -150,7 +150,7 @@ export default function App() {
               <img
                 src={logo1}
                 alt="Logo TRINGLIS"
-                className="mx-auto h-52 w-52 object-contain"
+                className="mx-auto h-92 w-92 object-contain"
               />
               <div>
                 <h1 className="text-2xl font-black tracking-wide text-slate-800">
